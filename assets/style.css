@@ -160,3 +160,6 @@ pre.code { margin: 0; background: var(--code-bg); color: var(--code-ink); paddin
 .v-grid { stroke: var(--line); stroke-width: 1; }
 .v-line { fill: none; stroke-width: 2.5; }
 .foot { margin-top: 60px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+
+/* Show code exactly as typed: no => / != ligatures */
+pre, code, .code { font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }
