@@ -1,25 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DSA Portfolio</title>
-    <style>
-        body { font-family: sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; }
-        h1 { border-bottom: 2px solid #eee; }
-        .project-list { margin-top: 20px; }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data Structures &amp; Algorithms, Visualized</title>
+  <meta name="description" content="Every core data structure and algorithm explained, with Java and C# code and interactive visualizers.">
+  <link rel="stylesheet" href="assets/style.css?v=202612150510">
 </head>
 <body>
-    <h1>Data Structures & Algorithms Portfolio</h1>
-    <p>Welcome! This is where I'm documenting my journey through DSA. Projects coming soon.</p>
-    
-    <div class="project-list">
-        <h2>My Implementation Progress</h2>
-        <ul>
-            <li><a href="simple-sorting/">Simple Sorting Algorithms</a></li>
-            <li><em>Loading projects...</em></li>
-        </ul>
+  <header class="topbar">
+    <button id="menu-btn" class="icon-btn" aria-label="Open lesson list" aria-expanded="false">☰</button>
+    <a href="#/" class="brand"><span class="brand-mark">{ }</span> DSA Visualized</a>
+    <div class="top-actions">
+      <label class="lang-pick">Code:
+        <select id="lang-select" aria-label="Code language">
+          <option value="java">Java</option>
+          <option value="cs">C#</option>
+        </select>
+      </label>
     </div>
+  </header>
+
+  <div class="layout">
+    <nav id="sidebar" class="sidebar" aria-label="Lessons">
+      <input id="nav-search" type="search" placeholder="Search lessons…" aria-label="Search lessons">
+      <div id="nav-tree"></div>
+    </nav>
+    <div id="scrim" class="scrim" hidden></div>
+    <main id="main" class="main" tabindex="-1"></main>
+  </div>
+
+  <script src="assets/code-data.js?v=202612150510"></script>
+  <script src="assets/lessons-a.js?v=202612150510"></script>
+  <script src="assets/lessons-b.js?v=202612150510"></script>
+  <script src="assets/lessons-c.js?v=202612150510"></script>
+  <script src="assets/viz.js?v=202612150510"></script>
+  <script src="assets/viz-sorting.js?v=202612150510"></script>
+  <script src="assets/viz-lists.js?v=202612150510"></script>
+  <script src="assets/viz-trees.js?v=202612150510"></script>
+  <script src="assets/viz-graphs.js?v=202612150510"></script>
+  <script src="assets/app.js?v=202612150510"></script>
 </body>
 </html>
